@@ -1,0 +1,12 @@
+# Hasil kompilasi C
+*.exe
+*.out
+*.o
+bin/
+build/
+# File database/uji coba lokal (opsional)
+*.txt
+*.dat
+# Konfigurasi editor/OS
+.vscode/
+.DS_Store
